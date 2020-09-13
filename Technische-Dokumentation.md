@@ -1,4 +1,4 @@
-Diese Seite dokumentiert die verschiedenen Technologien weleche für die Implementierung der Applikation verwendet wurden. Sämtliche benutzten Technologien sind Open Source die Benutzung ist kostenfrei. 
+Diese Seite dokumentiert die verschiedenen Technologien welche für die Implementierung der Applikation verwendet wurden. Sämtliche benutzten Technologien sind Open Source die Benutzung ist kostenfrei. 
 
 # Benutzeroberfläche
 rssm-agreg wurde mit dem Electron Framework entwickelt, welches die Erstellung einer Desktop Applikation aus standard Webtechnologien (HTML, CSS und JavaScript) erlaubt und auf dem Desktop Computer des Benutzers, unabhängig von einem Webserver, ausgeführt wird. 
