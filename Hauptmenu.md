@@ -1,5 +1,7 @@
 Das Hauptmenu and der linke Seite sowie das Applikationsmenu erlaubt dem Benutzer Informationen über das Aktienregister abzurufen und Aktionen auszuführen um Personendaten und Aktien Transaktionen zu tätigen. Zudem können Einstellungen der Applikation eingesehen und verändert werden. 
 
+## Aktienregister
+
 ### Dashboard
 Das Dashboard zeigt eine Übersicht über die momentane Anzahl an verfügbaren Aktien (aktien die momentan in Besitz der RSSM sind) und der erfassten Aktionären. Die Grafik zeigt den Verlauf der Aktienverfügbarkeit über die Jahre. 
 
@@ -20,4 +22,23 @@ Das Aktienregister führt ein Journal über alle getätigten Aktientransaktionen
 aufgelistet und durchsuchbar. Jede Journaleintrag entält eine eindeutige Journalnummer, die Information über die Person sowie Art der Aktientransaktion sowie der involvierten Aktien. 
 
 Das i Icon an der linken Seite der Tabelle erlaut es alle Information eines Journaleintrages darzustellen. Zusätzlich wird im Tab **Aktien** eine Liste der in diesem Journaleintrag involvierten Aktien angezeigt. Der Tab **Kommentare** zeigt alle registrierten Kommentare für diesen Eintrag auf. Neue Kommentare können im Tab **Kommentare Erfassen** erfasst werden. 
+
+## Aktionen
+
+### Verkauf
+
+### Rückkauf
+
+### Übertrag
+
+### Mutation
+
+### Person Erfassen
+
+### Jahresbericht
+
+## Administration
+
+### Einstellungen
+
 
