@@ -12,9 +12,12 @@ Eine ähnliche Tabelle wie das Aktienregister, jedoch werden für jede Aktie all
 ### Aktionäre
 Das Verzeichnis der Akionäre. Es werden die Stammdaten aller Aktionäre aufgelistet - auch diejenigen welche keine Aktien mehr besitzen. Die Kolonne **Aktien** beschreibt die anzahl Aktien die die Person momentan besitzt. Die Kolonne **Aktiv** beschreibt ob die Person noch auf der Verteilerliste für die Korrespondenz geführt wird.
 
-Das **i** Icon an der linken Seite der Tabelle erlaut es alle Information einer Person darzustellen. Zusätzlich wird im Tab **Aktien** eine Liste der aud diese person registrierten Aktien angezeigt. Der Tab **Kommentare** zeigt alle registrierten Kommentare für die Person auf. Neue Kommentare können im Tab **Kommentare Erfassen** erfasst werden. 
-Der Tab **Protokoll** zeigt alle in der Verganenheit getätigten Mutationen an den Stammdaten der Person._ (Bitte beachte, dass Mutationen erst seit der Applikations Version 1.6.0 protokolliert werden)_
+Das **i** Icon an der linken Seite der Tabelle erlaut es alle Information einer Person darzustellen. Zusätzlich wird im Tab **Aktien** eine Liste der auf diese person registrierten Aktien angezeigt. Der Tab **Kommentare** zeigt alle registrierten Kommentare für die Person auf. Neue Kommentare können im Tab **Kommentare Erfassen** erfasst werden. 
+Der Tab **Protokoll** zeigt alle in der Verganenheit getätigten Mutationen an den Stammdaten der Person. _(Bitte beachte, dass Mutationen erst seit der Applikations Version 1.6.0 protokolliert werden)_
 
+### Journal
+Das Aktienregister führt ein Journal über alle getätigten Aktientransaktionen. Das Journal wird in Papierform geführt und ist in elektronischer Form hier 
+aufgelistet und durchsuchbar. Jede Journaleintrag entält eine eindeutige Journalnummer, die Information über die Person sowie Art der Aktientransaktion sowie der involvierten Aktien. 
 
- 
+Das i Icon an der linken Seite der Tabelle erlaut es alle Information eines Journaleintrages darzustellen. Zusätzlich wird im Tab **Aktien** eine Liste der in diesem Journaleintrag involvierten Aktien angezeigt. Der Tab **Kommentare** zeigt alle registrierten Kommentare für diesen Eintrag auf. Neue Kommentare können im Tab **Kommentare Erfassen** erfasst werden. 
 
