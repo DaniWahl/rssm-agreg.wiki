@@ -10,10 +10,11 @@ Das Aktienregister listet alle Stammaktien und deren momentane Besitzer tabellar
 Eine ähnliche Tabelle wie das Aktienregister, jedoch werden für jede Aktie alle Besizter (aktuelle und vergangene) aufgelistet. Zusätzlich wird die Generationsnummer sowie das Transaktionsdatum angezeigt. 
 
 ### Aktionäre
-Das Verzeichnis der Akionäre. Es werden die Stammdaten aller Aktionäre aufgelistet - auch diejenigen welche keine Aktien mehr besitzen. Die Kolonne **Aktien ** beschreibt die anzahl Aktien die die Person momentan besitzt. Die Kolonne **Aktiv **beschreibt ob die Person noch auf der Verteilerliste für die Korrespondenz geführt wird.
+Das Verzeichnis der Akionäre. Es werden die Stammdaten aller Aktionäre aufgelistet - auch diejenigen welche keine Aktien mehr besitzen. Die Kolonne **Aktien** beschreibt die anzahl Aktien die die Person momentan besitzt. Die Kolonne **Aktiv** beschreibt ob die Person noch auf der Verteilerliste für die Korrespondenz geführt wird.
 
-Das **i** Icon an der linken Seite der Tabelle erlaut es alle Information einer Person darzustellen. Zusätzlich wird im Tab **Aktien **eine Liste der aud diese person registrierten Aktien angezeigt. Der Tab Kommentare zeigt alle registrierten Kommentare für die Person auf. Neue Kommentare können im Tab Kommentare Erfassen erfasst werden. 
-Der Tab Protokoll zeigt alle in der Verganenheit getätigten Mutationen an den Stammdaten der Person. (Bitte beachte, dass Mutationen erst seit der Applikations Version 1.6.0 protokolliert werden)
+Das **i** Icon an der linken Seite der Tabelle erlaut es alle Information einer Person darzustellen. Zusätzlich wird im Tab **Aktien** eine Liste der aud diese person registrierten Aktien angezeigt. Der Tab **Kommentare** zeigt alle registrierten Kommentare für die Person auf. Neue Kommentare können im Tab **Kommentare Erfassen** erfasst werden. 
+Der Tab **Protokoll** zeigt alle in der Verganenheit getätigten Mutationen an den Stammdaten der Person._ (Bitte beachte, dass Mutationen erst seit der Applikations Version 1.6.0 protokolliert werden)_
+
 
  
 
