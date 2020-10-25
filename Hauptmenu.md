@@ -7,9 +7,7 @@ Das Dashboard zeigt eine Übersicht über die momentane Anzahl an verfügbaren A
 
 ### Aktienregister 
 Das Aktienregister listet alle Stammaktien und deren momentane Besitzer tabellarisch auf. Die Tabelle kann über die verschiedenen Kolonnen sortiert werden und bietet eine Suchfunktion um schnell eine bestimmte Aktie anhand der Aktien Nummer oder des Aktionärs zu finden. 
-
-### Aktienregister Historie
-Eine ähnliche Tabelle wie das Aktienregister, jedoch werden für jede Aktie alle Besizter (aktuelle und vergangene) aufgelistet. Zusätzlich wird die Generationsnummer sowie das Transaktionsdatum angezeigt. 
+Der Schalter Aktuell/Historsch erlaubt es die Tabelle die aktuellen Aktieninhaber oder alle historischen Inhaber zu filtern. 
 
 ### Aktionäre
 Das Verzeichnis der Akionäre. Es werden die Stammdaten aller Aktionäre aufgelistet - auch diejenigen welche keine Aktien mehr besitzen. Die Kolonne **Aktien** beschreibt die anzahl Aktien die die Person momentan besitzt. Die Kolonne **Aktiv** beschreibt ob die Person noch auf der Verteilerliste für die Korrespondenz geführt wird.
