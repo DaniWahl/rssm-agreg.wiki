@@ -27,7 +27,7 @@ Die folgenden Kapitel beschreiben das Vorgehen und die Benutzung der Software f�
 ### Verkauf
 Verkauf von Aktien an einen neuen oder bestehenden Aktion채r.
 
-> Der Aktienregisterf체hrer erh채lt von der Buchhaltung der Schule die Information 체ber die Person, die Anzahl der gekauften Aktien sowie das Buchungsdatum der eingegangenen Zahlung. 
+Der Aktienregisterf체hrer erh채lt von der Buchhaltung der Schule die Information 체ber die **Person**, die **Anzahl** der gekauften Aktien sowie das **Buchungsdatum** der eingegangenen Zahlung. 
 
 ### R체ckkauf
 
