@@ -1,4 +1,5 @@
 Das Hauptmenu and der linke Seite sowie das Applikationsmenu erlaubt dem Benutzer Informationen über das Aktienregister abzurufen und Aktionen auszuführen um Personendaten und Aktien Transaktionen zu tätigen. Zudem können Einstellungen der Applikation eingesehen und verändert werden. 
+Die folgenden Kapitel beschreiben die Anwendung der Software und die Aktionen für die Verwaltung des Aktienregisters. 
 
 ## Aktienregister
 
@@ -16,14 +17,17 @@ Das **i** Icon an der linken Seite der Tabelle erlaut es alle Information einer 
 Der Tab **Protokoll** zeigt alle in der Verganenheit getätigten Mutationen an den Stammdaten der Person. _(Bitte beachte, dass Mutationen erst seit der Applikations Version 1.6.0 protokolliert werden)_
 
 ### Journal
-Das Aktienregister führt ein Journal über alle getätigten Aktientransaktionen. Das Journal wird in Papierform geführt und ist in elektronischer Form hier 
-aufgelistet und durchsuchbar. Jede Journaleintrag entält eine eindeutige Journalnummer, die Information über die Person sowie Art der Aktientransaktion sowie der involvierten Aktien. 
+Das Aktienregister führt ein Journal über alle getätigten Aktientransaktionen. Das Journal wird in Papierform geführt und ist in elektronischer Form hier aufgelistet und durchsuchbar. Jede Journaleintrag entält eine eindeutige Journalnummer, die Information über die Person sowie Art der Aktientransaktion sowie der involvierten Aktien. 
 
 Das i Icon an der linken Seite der Tabelle erlaut es alle Information eines Journaleintrages darzustellen. Zusätzlich wird im Tab **Aktien** eine Liste der in diesem Journaleintrag involvierten Aktien angezeigt. Der Tab **Kommentare** zeigt alle registrierten Kommentare für diesen Eintrag auf. Neue Kommentare können im Tab **Kommentare Erfassen** erfasst werden. 
 
 ## Aktionen
+Die folgenden Kapitel beschreiben das Vorgehen und die Benutzung der Software für die verschiedenen Aktionen zur Verwaltung des Aktienregisters.  
 
 ### Verkauf
+Verkauf von Aktien an einen neuen oder bestehenden Aktionär.
+
+> Der Aktienregisterführer erhält von der Buchhaltung der Schule die Information über die Person, die Anzahl der gekauften Aktien sowie das Buchungsdatum der eingegangenen Zahlung. 
 
 ### Rückkauf
 
