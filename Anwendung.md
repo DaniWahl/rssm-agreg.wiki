@@ -25,6 +25,7 @@ Das i Icon an der linken Seite der Tabelle erlaut es alle Information eines Jour
 Die folgenden Kapitel beschreiben das Vorgehen und die Benutzung der Software für die verschiedenen Aktionen zur Verwaltung des Aktienregisters.  
 
 ### Verkauf
+![](https://github.com/DaniWahl/rssm-agreg/blob/master/assets/screenshots/verkauf1.png)
 Verkauf von Aktien an einen neuen oder bestehenden Aktionär.
 
 Der Aktienregisterführer erhält von der Buchhaltung der Schule die Information über die **Person**, die **Anzahl** der gekauften Aktien sowie das **Buchungsdatum** der eingegangenen Zahlung. 
