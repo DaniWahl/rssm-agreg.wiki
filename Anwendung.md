@@ -25,10 +25,15 @@ Das i Icon an der linken Seite der Tabelle erlaut es alle Information eines Jour
 Die folgenden Kapitel beschreiben das Vorgehen und die Benutzung der Software für die verschiedenen Aktionen zur Verwaltung des Aktienregisters.  
 
 ### Verkauf
-![](https://github.com/DaniWahl/rssm-agreg/blob/master/assets/screenshots/verkauf1.png)
 Verkauf von Aktien an einen neuen oder bestehenden Aktionär.
 
 Der Aktienregisterführer erhält von der Buchhaltung der Schule die Information über die **Person**, die **Anzahl** der gekauften Aktien sowie das **Buchungsdatum** der eingegangenen Zahlung. 
+
+![](https://github.com/DaniWahl/rssm-agreg/blob/master/assets/screenshots/verkauf1.png)
+
+* Im Suchfeld **Aktionär** können bestehenden Personen Daten aufgerufen werden falls Aktien an einen bestehenden Aktionär verkauft werden.
+* Im Feld **Anzahl Aktien** wird erfasst wieviele Aktien der Person verkauft werden. Das Aktienregister Program sucht eine entsprechende Anzahl zum Verkauf  stehenden Aktien aus der Datenbank und stellt diese im unteren Bereich dar.
+* Im Feld **Buchung** wird das Datum der Beldüberweisung erfasst. Das erfassen des korrekten Datums ist wichtig damit der Jahresbericht mit den Informationen in der Buchhaltung übereinstimmt. Falls dieses Feld leer bleibt, wird das aktuelle Datum benutzt.  
 
 ### Rückkauf
 
