@@ -34,6 +34,18 @@ Der Aktienregisterführer erhält von der Buchhaltung der Schule die Information
 * Im Suchfeld **Aktionär** können bestehenden Personen Daten aufgerufen werden falls Aktien an einen bestehenden Aktionär verkauft werden.
 * Im Feld **Anzahl Aktien** wird erfasst wieviele Aktien der Person verkauft werden. Das Aktienregister Program sucht eine entsprechende Anzahl zum Verkauf  stehenden Aktien aus der Datenbank und stellt diese im unteren Bereich dar.
 * Im Feld **Buchung** wird das Datum der Beldüberweisung erfasst. Das erfassen des korrekten Datums ist wichtig damit der Jahresbericht mit den Informationen in der Buchhaltung übereinstimmt. Falls dieses Feld leer bleibt, wird das aktuelle Datum benutzt.  
+* Im Feld **Zertifikat** wird festgelegt wie die Aktie ausgestellt wird. Folgende Optionen stehen zur Verfügung:
+1. **Elektronisch**: Diese Aktie wird nur elektronisch im Aktienregister ausgestellt. Es wird kein physisches Aktienzertifikat ausgedruckt.
+2. **Papier**: Es wird ein physisches Aktienzertifikat ausgedruckt, welches den Geldwert an sich bindet.
+3. **Reservierung**: Es wird kein Zertifikat ausgestellt, die Aktie wird lediglich auf die Person reserviert.
+
+Ein Klick auf die Schaltfläcke **VERKAUF** führt die Aktientransaktion aus. Ist die Person noch nicht bekannt, wird ein neuer Personen Datensatz erstellt. 
+
+Es werden folgende Dokumente erstellt:
+* **Journalblatt**
+* **Begleitbrief** mit **Aktienportfolio** des Aktionärs (bitte nicht beitseitig ausdrucket)
+* **Aktienzertifikate** (falls Zertifikattype **Papier** ausgewählt wurde)
+* **Infoblatt** zum Aktienrückkauf
 
 ### Rückkauf
 
