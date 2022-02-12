@@ -48,6 +48,21 @@ Es werden folgende Dokumente erstellt:
 * **Infoblatt** zum Aktienrückkauf
 
 ### Rückkauf
+Rückkauf von Aktien von einem Aktionär an die RSSM
+
+Der Aktienregisterführer erhält von der Buchhaltung der Schule die Aktienzertifikate (im Fall von Papierzertifikaten), sowie Information über die **Person**, die **Anzahl** der zurückgekauften Aktien sowie das **Buchungsdatum** der ausgehenden Zahlung. 
+ 
+![](https://github.com/DaniWahl/rssm-agreg/blob/master/assets/screenshots/rueckkauf1.png)
+
+* Mit dem Suchfeld **Aktionär** wird nach der Person gesucht, von welcher die Aktien zurückgekauft wurden. 
+Nach auswählen der Person, werden alle Aktien in deren Besitz angezeigt. 
+* Wählen Sie die zurückzukaufenden Aktien aus.
+* Im Feld **Buchung** wird das Datum der Beldüberweisung erfasst. Das erfassen des korrekten Datums ist wichtig damit der Jahresbericht mit den Informationen in der Buchhaltung übereinstimmt. Falls dieses Feld leer bleibt, wird das aktuelle Datum benutzt.  
+
+Ein Klick auf die Schaltfläche **RÜCKKAUF** führt die Aktientransaktion aus.
+
+Es werden folgende Dokumente erstellt:
+* **Journalblatt**
 
 ### Übertrag
 
