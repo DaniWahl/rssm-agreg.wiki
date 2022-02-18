@@ -1,2 +1,0 @@
-# Automatische Updates
-lorem
